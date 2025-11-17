@@ -1,0 +1,92 @@
+.home {
+text-align: center;
+color: white;
+margin-top: 50px;
+}
+
+.ep-container {
+position: relative;
+display: inline-block;
+}
+
+.ep-cover {
+width: 400px;
+border-radius: 10px;
+box-shadow: 0 0 20px rgba(155, 94, 255, 0.4);
+animation: fadeIn 2s ease-in;
+}
+
+.vandi-tag {
+position: absolute;
+top: 50%;
+left: 50%;
+width: 300px;
+opacity: 0.08;
+transform: translate(-50%, -50%);
+animation: tagPulse 5s infinite ease-in-out;
+filter: drop-shadow(0 0 10px #9b5eff);
+}
+
+@keyframes tagPulse {
+0%, 100% {
+opacity: 0.06;
+transform: translate(-50%, -50%) scale(1);
+}
+50% {
+opacity: 0.15;
+transform: translate(-50%, -50%) scale(1.05);
+}
+}
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(20px); }
+to { opacity: 1; transform: translateY(0); }
+}
+.vandi-tag-over {
+display: block;
+margin: 0 auto 20px auto;
+width: 250px; /* taille moyenne */
+opacity: 0.25; /* au lieu de 0.1 */
+animation: tagPulse 5s infinite ease-in-out;
+filter: drop-shadow(0 0 10px #9b5eff);
+transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.vandi-tag-over:hover {
+opacity: 0.4;
+transform: scale(1.02);
+}
+
+@keyframes tagPulse {
+0%, 100% {
+opacity: 0.2;
+transform: scale(1);
+}
+50% {
+opacity: 0.35;
+transform: scale(1.05);
+}
+}
+
+.logos-flex {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 60px;
+margin-bottom: 40px;
+flex-wrap: wrap;
+}
+
+.vandi-logo-home,
+.reapx-logo-home {
+max-width: 220px;
+opacity: 0.85;
+filter: drop-shadow(0 0 10px #9b5eff);
+transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.vandi-logo-home:hover,
+.reapx-logo-home:hover {
+transform: scale(1.05);
+opacity: 1;
+}

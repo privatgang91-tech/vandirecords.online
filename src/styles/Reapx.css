@@ -1,0 +1,139 @@
+.reapx-page {
+padding: 100px 20px 60px 20px;
+background: linear-gradient(145deg, #050505, #0f0f11);
+color: #e1e1e1;
+min-height: 100vh;
+font-family: 'Inter', sans-serif;
+animation: bgShift 20s infinite alternate;
+}
+
+@keyframes bgShift {
+0% { background-position: 0% 50%; }
+100% { background-position: 100% 50%; }
+}
+
+.reapx-hero {
+text-align: center;
+margin-bottom: 50px;
+}
+
+.reapx-title {
+font-size: 3.5rem;
+color: #00ffcc;
+text-shadow:
+0 0 6px #00ffcc,
+0 0 20px #00ffcc,
+0 0 40px #6600ff;
+animation: glitchText 2s infinite;
+}
+
+.reapx-subtitle {
+font-size: 1.2rem;
+color: #888;
+font-style: italic;
+letter-spacing: 1.5px;
+}
+
+.release-section {
+text-align: center;
+margin: 60px auto;
+}
+
+.section-title {
+font-size: 1.6rem;
+margin-bottom: 30px;
+color: #9c6eff;
+text-shadow: 0 0 12px rgba(156, 110, 255, 0.5);
+}
+
+.release-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+gap: 20px;
+max-width: 900px;
+margin: auto;
+}
+
+.release-card {
+background: rgba(255, 255, 255, 0.03);
+border: 1px solid rgba(0, 255, 204, 0.2);
+border-radius: 14px;
+padding: 20px;
+transition: all 0.3s ease;
+box-shadow: 0 0 20px rgba(0, 255, 204, 0.1);
+}
+
+.release-card:hover {
+transform: scale(1.03);
+box-shadow: 0 0 30px rgba(0, 255, 204, 0.25);
+}
+
+.release-card h3 {
+font-size: 1.1rem;
+color: #00ffee;
+}
+
+.release-card a {
+display: inline-block;
+margin-top: 10px;
+color: #a7f7ff;
+text-decoration: none;
+font-size: 0.9rem;
+transition: 0.3s;
+}
+
+.release-card a:hover {
+color: #fff;
+text-shadow: 0 0 8px #00ffee;
+}
+
+.about-section {
+margin-top: 80px;
+text-align: center;
+max-width: 750px;
+margin-left: auto;
+margin-right: auto;
+line-height: 1.8;
+}
+
+.about-text {
+font-size: 1rem;
+color: #bbb;
+background: rgba(0, 0, 0, 0.2);
+padding: 20px;
+border-radius: 10px;
+border-left: 4px solid #00ffee;
+text-shadow: 0 0 4px rgba(0,255,200,0.1);
+}
+
+.footer {
+margin-top: 80px;
+text-align: center;
+font-size: 0.9rem;
+color: #666;
+border-top: 1px solid rgba(255, 255, 255, 0.05);
+padding-top: 20px;
+}
+
+.glitch-text {
+position: relative;
+color: #a200ff;
+animation: flickerText 3s infinite steps(60);
+text-shadow:
+0 0 5px #a200ff,
+0 0 12px #00ffee;
+}
+
+@keyframes flickerText {
+0%, 89%, 92%, 100% { opacity: 1; }
+90%, 91%, 93% { opacity: .92; }
+}
+
+@keyframes glitchText {
+0% { text-shadow: 0 0 5px #00ffee; }
+20% { text-shadow: 2px 0 #ff00ff; }
+40% { text-shadow: -2px 0 #00ffee; }
+60% { text-shadow: 1px -1px #00ffee; }
+80% { text-shadow: -1px 1px #00ffee; }
+100% { text-shadow: 0 0 5px #00ffee; }
+}

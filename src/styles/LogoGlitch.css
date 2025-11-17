@@ -1,0 +1,27 @@
+/* src/styles/LogoGlitch.css */
+.logo-glitch-container {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  z-index: 100;
+}
+
+.logo-glitch {
+  width: 90px;
+  animation: pulse-glow 2s infinite alternate, glitch-shake 0.6s infinite;
+  filter: drop-shadow(0 0 6px #9b5eff);
+}
+
+@keyframes pulse-glow {
+  0% { opacity: 0.8; filter: drop-shadow(0 0 4px #9b5eff); }
+  100% { opacity: 1; filter: drop-shadow(0 0 12px #b05fff); }
+}
+
+@keyframes glitch-shake {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(1px, -1px); }
+  40% { transform: translate(-1px, 1px); }
+  60% { transform: translate(1px, 1px); }
+  80% { transform: translate(-1px, -1px); }
+  100% { transform: translate(0, 0); }
+}
